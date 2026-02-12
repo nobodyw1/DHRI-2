@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Expertise | Services | DHRI</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* McKinsey Diversity Page Inspired Styles */
+        .mck-hero {
+            background-color: var(--color-primary);
+            color: white;
+            padding: 10rem 0 6rem;
+        }
+
+        .mck-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            line-height: 1.1;
+            max-width: 900px;
+            margin-bottom: 2rem;
+            color: white;
+        }
+
+        .mck-hero p {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 800px;
+        }
+
+        .mck-intro {
+            padding: 6rem 0;
+            background: white;
+            border-bottom: 1px solid #eee;
+        }
+
+        .mck-grid-layout {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        @media (min-width: 992px) {
+            .mck-grid-layout {
+                grid-template-columns: 350px 1fr;
+            }
+        }
+
+        .section-label {
+            font-family: var(--font-primary);
+            font-size: 1rem;
+            text-transform: none;
+            letter-spacing: normal;
+            font-weight: 400;
+            color: var(--color-text-dark);
+            border-top: 1px solid var(--color-text-dark);
+            padding-top: 1rem;
+            display: inline-block;
+        }
+
+        .service-item {
+            margin-bottom: 5rem;
+        }
+
+        .service-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .service-item h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-item p {
+            font-size: 1.15rem;
+            line-height: 1.7;
+            color: var(--color-text-dark);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 1.5rem;
+        }
+
+        .service-list li {
+            padding: 1rem 0;
+            border-bottom: 1px solid #eee;
+            color: var(--color-text-dark);
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .service-list li::before {
+            content: '→';
+            color: var(--color-accent);
+            margin-right: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .cta-section {
+            background-color: var(--color-bg-off-white);
+            padding: 6rem 0;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation (White on dark hero) -->
+    <nav class="navbar navbar-dark">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">DHRI</a>
+            <div class="mobile-menu-btn"><i class="fas fa-bars">=</i></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="contact.html" class="btn btn-outline"
+                        style="border-color: rgba(255,255,255,0.3); color: white;">Get in Touch</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="mck-hero" style="position: relative; overflow: hidden;">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <h1 class="fade-in-up">Expertise that drives impact.</h1>
+            <p class="fade-in-up delay-1">We help organizations navigate complexity, mitigate risk, and seize
+                opportunities. Our work combines deep
+                policy expertise with strategic rigour to deliver measurable results.</p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="mck-intro">
+        <div class="container mck-grid-layout">
+            <div>
+                <span class="section-label">Our Capabilities</span>
+            </div>
+
+            <div>
+                <!-- Public Policy Advisory -->
+                <div class="service-item">
+                    <h2>Public Policy Advisory</h2>
+                    <p>We help clients navigate complex regulatory landscapes with evidence-based policy design and
+                        advocacy strategies. Our team assesses the impact of policy changes on your business model and
+                        helps you shape the narrative.</p>
+                    <ul class="service-list">
+                        <li>Legislative and regulatory impact assessment</li>
+                        <li>Policy design and drafting support</li>
+                        <li>Stakeholder mapping and engagement strategy</li>
+                        <li>Advocacy campaign management</li>
+                    </ul>
+                </div>
+
+                <!-- Strategic Consulting -->
+                <div class="service-item">
+                    <h2>Strategic Consulting</h2>
+                    <p>Building resilient strategies that align with long-term government and market trends. We work
+                        with leadership teams to define vision, identify growth opportunities, and mitigate risks.</p>
+                    <ul class="service-list">
+                        <li>Corporate strategy and vision setting</li>
+                        <li>Market entry and expansion strategy</li>
+                        <li>Risk management and mitigation</li>
+                        <li>Sustainability and ESG strategy</li>
+                    </ul>
+                </div>
+
+                <!-- Research & Analysis -->
+                <div class="service-item">
+                    <h2>Research & Analysis</h2>
+                    <p>Data-driven insights to support informed decision-making. We conduct rigorous economic analysis,
+                        market research, and feasibility studies to provide clear, actionable intelligence.</p>
+                    <ul class="service-list">
+                        <li>Macroeconomic analysis and forecasting</li>
+                        <li>Sector-specific market research</li>
+                        <li>Feasibility studies and business case development</li>
+                        <li>Thought leadership and white papers</li>
+                    </ul>
+                </div>
+
+                <!-- Government Relations -->
+                <div class="service-item">
+                    <h2>Government Relations</h2>
+                    <p>Building strong, credible frameworks for institutional engagement. We facilitate constructive
+                        dialogue between the private sector and government institutions based on trust.</p>
+                    <ul class="service-list">
+                        <li>Institutional partnership development</li>
+                        <li>Public-private partnership (PPP) structuring</li>
+                        <li>Regulatory compliance advisory</li>
+                        <li>High-level government liaison</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Components / CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h3
+                style="font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--color-primary); margin-bottom: 2rem;">
+                Ready to shape the future?</h3>
+            <a href="contact.html" class="btn btn-primary">Connect with us</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>DHRI</h4>
+                    <p>Shaping informed, sustainable, and impactful decisions.
+                    </p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li>info@dhri-consulting.com</li>
+                        <li>+91 98765 43210</li>
+                        <li>New Delhi, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DHRI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>

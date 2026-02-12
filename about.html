@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overview | About Us | DHRI</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* McKinsey Overview Inspired Styles */
+        .mck-hero {
+            padding: 10rem 0 6rem;
+            background-color: var(--color-primary);
+            border-bottom: 1px solid #e0e0e0;
+            color: white;
+        }
+
+        .mck-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            line-height: 1.2;
+            color: white;
+            max-width: 900px;
+            margin-bottom: 2rem;
+        }
+
+        .mck-hero p {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 800px;
+        }
+
+        .mck-section {
+            padding: 6rem 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .mck-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        @media (min-width: 992px) {
+            .mck-grid {
+                grid-template-columns: 300px 1fr;
+            }
+        }
+
+        .mck-label {
+            font-family: var(--font-primary);
+            font-size: 1rem;
+            text-transform: none;
+            letter-spacing: normal;
+            font-weight: 400;
+            color: var(--color-text-dark);
+            margin-bottom: 1rem;
+            padding-top: 0.5rem;
+            border-top: 1px solid var(--color-text-dark);
+            display: inline-block;
+        }
+
+        .mck-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--color-primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .mck-content p {
+            font-size: 1.1rem;
+            color: var(--color-text-dark);
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+            padding-top: 3rem;
+            border-top: 1px solid #eee;
+        }
+
+        .stat-item h4 {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-item p {
+            font-size: 0.95rem;
+            color: var(--color-text-muted);
+        }
+
+        .leadership-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .leader-card {
+            background: transparent;
+        }
+
+        .leader-img {
+            height: 300px;
+            background-color: #f0f0f0;
+            /* Placeholder gray */
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .leader-img::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 4px;
+            background: var(--color-accent);
+            transition: width 0.3s ease;
+        }
+
+        .leader-card:hover .leader-img::after {
+            width: 100%;
+        }
+
+        .leader-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .leader-role {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation (Dark Text for White BG) -->
+    <nav class="navbar navbar-dark">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">DHRI</a>
+            <div class="mobile-menu-btn"><i class="fas fa-bars">=</i></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="btn btn-outline"
+                        style="border-color: rgba(255,255,255,0.3); color: white;">Get in Touch</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="mck-hero" style="position: relative; overflow: hidden;">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <h1 class="fade-in-up">We help organizations create change that matters.</h1>
+            <p class="fade-in-up delay-1">DHRI is a global public policy and strategic consulting firm. We work with
+                leading organizations across
+                the private, public, and social sectors to deliver practical insights and long-term solutions.</p>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="mck-section">
+        <div class="container mck-grid">
+            <div>
+                <span class="mck-label">Who We Are</span>
+            </div>
+            <div class="mck-content">
+                <h3>Insights to Action</h3>
+                <p>DHRI combines deep sector knowledge with data-driven intelligence. With a strong focus on research,
+                    analysis, and strategic advisory, we support organisations in navigating evolving political,
+                    economic, and regulatory environments.</p>
+                <p>We believe that sound public policy is essential for inclusive growth, institutional stability, and
+                    responsible governance. Through collaborative engagement and rigorous analysis, DHRI helps clients
+                    translate policy into action and vision into measurable impact.</p>
+
+                <div class="stat-grid">
+                    <div class="stat-item">
+                        <h4>3+</h4>
+                        <p>Specialized Practice Areas</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>Global</h4>
+                        <p>Perspective & Reach</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>100%</h4>
+                        <p>Client Commitment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section class="mck-section" style="border-bottom: none;">
+        <div class="container mck-grid">
+            <div>
+                <span class="mck-label">Leadership</span>
+            </div>
+            <div class="mck-content">
+                <h3>Meet Our Partners</h3>
+                <p style="max-width: 600px; margin-bottom: 2rem;">Our leadership team brings decades of experience in
+                    public policy, strategy, and analytics.</p>
+
+                <div class="leadership-grid">
+                    <!-- Priyank Goswami -->
+                    <div class="leader-card">
+                        <div class="leader-img"></div>
+                        <div class="leader-name">Priyank Goswami</div>
+                        <div class="leader-role">Director – Analytics</div>
+                        <p style="font-size: 0.95rem; color: var(--color-text-dark);">Leads analytical and advisory
+                            services. Focuses on economic analysis and risk assessment.</p>
+                    </div>
+
+                    <!-- Kartik Sharma -->
+                    <div class="leader-card">
+                        <div class="leader-img"></div>
+                        <div class="leader-name">Kartik Sharma</div>
+                        <div class="leader-role">Director – Strategy</div>
+                        <p style="font-size: 0.95rem; color: var(--color-text-dark);">Specialises in government
+                            relations and strategic partnerships. Oversees client strategy.</p>
+                    </div>
+
+                    <!-- Abin Joseph -->
+                    <div class="leader-card">
+                        <div class="leader-img"></div>
+                        <div class="leader-name">Abin Joseph</div>
+                        <div class="leader-role">Co-Founder & Managing Partner</div>
+                        <p style="font-size: 0.95rem; color: var(--color-text-dark);">Leads DHRI’s research and advisory
+                            practice. Expert in policy analysis and stakeholder engagement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>DHRI</h4>
+                    <p>Shaping informed, sustainable, and impactful decisions.
+                    </p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li>info@dhri-consulting.com</li>
+                        <li>+91 98765 43210</li>
+                        <li>New Delhi, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DHRI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>
